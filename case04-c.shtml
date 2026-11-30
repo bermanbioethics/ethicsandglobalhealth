@@ -1,0 +1,120 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<title>Ethical Challenges in Short-Term Global Health Training</title>
+<link href="style.css" rel="stylesheet" type="text/css" />
+<script type='text/javascript' src='/js/jquery-1.5.1.min.js'></script>
+<script src="SpryAssets/SpryAccordion.js" type="text/javascript"></script>
+<script src="SpryAssets/SpryCollapsiblePanel.js" type="text/javascript"></script>
+<link href="SpryAssets/SpryAccordion.css" rel="stylesheet" type="text/css" />
+<link href="SpryAssets/SpryCollapsiblePanel.css" rel="stylesheet" type="text/css" />
+<link rel="stylesheet" type="text/css" href="shadowbox-3.0.3/shadowbox.css">
+<script type="text/javascript" src="shadowbox-3.0.3/shadowbox.js"></script>
+<script type="text/javascript">
+Shadowbox.init({
+    overlayOpacity:  0.7
+});
+</script>
+<script>
+function openAllPanels()
+{
+	cpg2.openAllPanels();
+}
+</script>
+</head>
+<body id="EnsuringSustainableandAppropriateBenefits" class="vignette03">
+<table width="970" border="0" id="mainTable">
+  <tr>
+    <td colspan="2"><img src="images/johnsHopkinsLogo.gif" id="topLeftLogo" width="325" height="60" alt="Johns Hopkins Logo" /><img src="images/stanfordLogo.gif" id="topRightLogo" alt="Stanford Logo" width="260" height="60" /></td>
+  </tr>
+  <tr>
+    <td colspan="2" id="gridHeader">Ethical Challenges in Short-Term Global Health Training</td>
+  </tr>
+  <tr>
+    <td valign="top" id="menucol"><!--#include virtual="sidebarMenu.shtml" --></td>
+    <td valign="top" id="content"><div id="videoCont">
+        <div id="video"><a href="movies/Case_7-Question_3.m4v" rel="shadowbox;height=480;width=640"><img src="images/Case-7-Vignette-3.jpg" width="336" height="252" /></a></div>
+        <div id="videoDescription">
+          <p><strong>Sam then receives a call from a friend who is interested in donating an old reverse osmosis machine. Click image to start video.</strong></p>
+		  <div id="videoTranscript"><a href="transcripts/case_4_vig_3.pdf" target="_blank">View transcript</a></div>
+</div>
+      </div>
+      <div id="questionText"><span id="contentTitle">CASE 4: Ensuring Sustainable and Appropriate Benefits</span><br />
+      	<p><strong>Vignette 3: </strong>Sam has learned three important lessons so far about appropriate benefits: </p>
+        <ol start="1" type="1">
+          <li>Whether a perceived benefit will be an actual benefit for a patient may be difficult to discern.<br />
+            <br />
+          </li>
+          <li>Benefits should be responsive to local circumstances.<br />
+            <br />
+          </li>
+          <li>In some cases, knowing how best to distribute benefits can be challenging. For example, Sam struggled with whether to give non-standard ciprofloxacin to the child rather than saving it, e.g., for a different patient with diarrhea. </li>
+        </ol>
+        <p>Sam realizes his knowledge is growing, particularly when a friend calls to tell him that he’d like to donate an old reverse osmosis machine to aid with water sanitation in the area. </p>
+<p><strong><a name="questions" id="questions"></a></strong><strong>Sam asks his friend a few insightful questions. All of them are appropriate, except for one. Choose the INAPPROPRIATE answer. </strong></p>
+        <div id="CollapsiblePanelGroup2" class="CollapsiblePanelGroup">
+          <div class="CollapsiblePanel">
+            <div class="CollapsiblePanelTab" tabindex="0">
+              <div class="button greyButton">Select</div>
+              <div class="quizQuestion">&quot;Have we asked the local community about this?&quot;</div>
+            </div>
+            <div class="CollapsiblePanelContent">This is an appropriate question. Remember that it is important to ensure the community desires a particular donation. <strong>Choose a different answer.</strong></div>
+          </div>
+          <div class="CollapsiblePanel">
+            <div class="CollapsiblePanelTab" tabindex="0">
+              <div class="button greyButton">Select</div>
+              <div class="quizQuestion">&quot;Is this technology appropriate? Electrical power is inconsistent here.&quot;  </div>
+            </div>
+            <div class="CollapsiblePanelContent">This is an appropriate question. Sam is worried that the reverse osmosis machine is not feasible for use in this community. <strong>Choose a different answer.</strong></div>
+          </div>
+          <div class="CollapsiblePanel">
+            <div class="CollapsiblePanelTab" tabindex="0">
+              <div class="button greyButton">Select</div>
+              <div class="quizQuestion">&quot;Does the machine meet donor country safety standards? I am worried about setting a double standard.&quot;  </div>
+            </div>
+            <div class="CollapsiblePanelContent ">This is an appropriate question. Sam is worried that the donated “old” item no longer meets accepted standards in the donor country. While one might accept some variations in quality, those involving safety and efficacy are generally inappropriate (e.g., expired or outdated drugs). <strong>Choose a different answer. </strong></div>
+          </div>
+          <div class="CollapsiblePanel">
+            <div class="CollapsiblePanelTab" tabindex="0">
+              <div class="button greyButton" onclick="cpg2.openAllPanels(3);">Select</div>
+              <!-- open all code uses 0 based numbering -->
+              <div class="quizQuestion">&quot;Is it free?&quot;</div>
+            </div>
+            <div class="CollapsiblePanelContent correct">This is an inappropriate question. Although cost might be important, the main issue here is not whether it is free. In fact, local communities might desire to pay a share for certain donated items. Sam should avoid this preconceived notion.</div>
+          </div>
+          <div class="CollapsiblePanel">
+            <div class="CollapsiblePanelTab" tabindex="0">
+              <div class="button greyButton">Select</div>
+              <div class="quizQuestion">&quot;How can we ensure its sustainability? Don’t these machines require frequent membrane changes?&quot; </div>
+            </div>
+            <div class="CollapsiblePanelContent ">This is an appropriate question. Sam astutely questions whether the benefit is sustainable for the local community.<strong> Choose a different answer.</strong></div>
+          </div>
+        </div>
+      </div>
+      </div>
+      <div class="viewAll"><a href="#questions" onclick="openAllPanels()" value="View All">View all responses</a></div>
+      <div class="nextLink">Click <a href="case04-conclusions.shtml">Next</a> to proceed…</div></td>
+  </tr>
+  </tr>
+  
+</table>
+<table width="970px" border="0" id="copyrightTable">
+  <tr>
+    <td align="center">&#169; Stanford University Center for Global Health and the Johns Hopkins University Berman Institute of Bioethics.<br />
+    	<img src="images/dd-logo.gif" width="206" height="59" /><br />
+    	Project funding provided by Doris Duke Charitable Foundation (DDCF)
+   		</td>
+  </tr>
+</table>
+<p>&nbsp; </p>
+<p>&nbsp;</p>
+<script type="text/javascript">
+	var Accordion1 = new Spry.Widget.Accordion("Accordion1", { useFixedPanelHeights: false, defaultPanel: 3 });;
+</script>
+<script language="JavaScript" type="text/javascript">
+var cpg2 = new Spry.Widget.CollapsiblePanelGroup("CollapsiblePanelGroup2", { contentIsOpen: false });
+</script>
+
+</body>
+</html>

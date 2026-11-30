@@ -1,0 +1,110 @@
+<!-- Side menu -->
+	<div class="menuItem home"><a href="index.shtml">Homepage</a></div>
+    <div class="menuItem aboutCaseStudies"><a href="curriculum.shtml">About the Case Series</a></div>
+    <div class="menuItem">Cases</div>
+      <div id="Accordion1" class="Accordion" tabindex="0">
+   	    <div class="AccordionPanel">
+			<div class="AccordionPanelTab">Developing Cultural Understanding</div>
+                <div class="AccordionPanelContent DevelopingCulturalUnderstanding">
+					 <div class="intro"><a href="case01-intro.shtml">Introduction</a></div>
+                     <div class="vignette01"><a href="case01-a.shtml">Vignette 1</a></div>
+                     <div class="vignette02"><a href="case01-b.shtml">Vignette 2</a></div>
+                     <div class="vignette03"><a href="case01-c.shtml">Vignette 3</a></div>
+                     <div class="conclusions"><a href="case01-conclusions.shtml">Conclusion</a></div>
+                </div>
+        </div>
+    	 <div class="AccordionPanel">
+			<div class="AccordionPanelTab">Ensuring Personal Safety</div>
+                <div class="AccordionPanelContent EnsuringPersonalSafety">
+					 <div class="intro"><a href="case02-intro.shtml">Introduction</a></div>
+                     <div class="vignette01"><a href="case02-a.shtml">Vignette 1</a></div>
+                     <div class="vignette02"><a href="case02-b.shtml">Vignette 2</a></div>
+                     <div class="vignette03"><a href="case02-c.shtml">Vignette 3</a></div>
+                     <div class="conclusions"><a href="case02-conclusions.shtml">Conclusion</a></div>
+                </div>
+        </div>
+          <div class="AccordionPanel">
+			<div class="AccordionPanelTab">Exceeding Level of Training</div>
+                <div class="AccordionPanelContent ExceedingLevelofTraining">
+					 <div class="intro"><a href="case03-intro.shtml">Introduction</a></div>
+                     <div class="vignette01"><a href="case03-a.shtml">Vignette 1</a></div>
+                     <div class="vignette02"><a href="case03-b.shtml">Vignette 2</a></div>
+                     <div class="vignette03"><a href="case03-c.shtml">Vignette 3</a></div>
+                     <div class="conclusions"><a href="case03-conclusions.shtml">Conclusion</a></div>
+                </div>
+          </div>
+          <div class="AccordionPanel">
+			<div class="AccordionPanelTab">Ensuring Sustainable and Appropriate Benefits</div>
+                <div class="AccordionPanelContent EnsuringSustainableandAppropriateBenefits">
+					 <div class="intro"><a href="case04-intro.shtml">Introduction</a></div>
+                     <div class="vignette01"><a href="case04-a.shtml">Vignette 1</a></div>
+                     <div class="vignette02"><a href="case04-b.shtml">Vignette 2</a></div>
+                     <div class="vignette03"><a href="case04-c.shtml">Vignette 3</a></div>
+                     <div class="conclusions"><a href="case04-conclusions.shtml">Conclusion</a></div>
+                </div>
+          </div>
+          <div class="AccordionPanel">
+			<div class="AccordionPanelTab">Addressing "Ancillary Benefits"</div>
+                <div class="AccordionPanelContent AddressingAncillaryBenefit">
+					 <div class="intro"><a href="case05-intro.shtml">Introduction</a></div>
+                     <div class="vignette01"><a href="case05-a.shtml">Vignette 1</a></div>
+                     <div class="vignette02"><a href="case05-b.shtml">Vignette 2</a></div>
+                     <div class="vignette03"><a href="case05-c.shtml">Vignette 3</a></div>
+                     <div class="conclusions"><a href="case05-conclusions.shtml">Conclusion</a></div>
+                </div>
+          </div>
+          <div class="AccordionPanel">
+			<div class="AccordionPanelTab">Recognizing Burdens</div>
+                <div class="AccordionPanelContent RecognizingBurdens">
+					 <div class="intro"><a href="case06-intro.shtml">Introduction</a></div>
+                     <div class="vignette01"><a href="case06-a.shtml">Vignette 1</a></div>
+                     <div class="vignette02"><a href="case06-b.shtml">Vignette 2</a></div>
+                     <div class="vignette03"><a href="case06-c.shtml">Vignette 3</a></div>
+                     <div class="conclusions"><a href="case06-conclusions.shtml">Conclusion</a></div>
+                </div>
+          </div>
+          <div class="AccordionPanel">
+			<div class="AccordionPanelTab">Shifting Resources</div>
+                <div class="AccordionPanelContent ShiftingResources">
+					 <div class="intro"><a href="case07-intro.shtml">Introduction</a></div>
+                     <div class="vignette01"><a href="case07-a.shtml">Vignette 1</a></div>
+                     <div class="vignette02"><a href="case07-b.shtml">Vignette 2</a></div>
+                     <div class="vignette03"><a href="case07-c.shtml">Vignette 3</a></div>
+                     <div class="conclusions"><a href="case07-conclusions.shtml">Conclusion</a></div>
+                </div>
+          </div>
+          <div class="AccordionPanel">
+			<div class="AccordionPanelTab">Telling the "Truth"</div>
+                <div class="AccordionPanelContent TellingTheTruth">
+					 <div class="intro"><a href="case08-intro.shtml">Introduction</a></div>
+                     <div class="vignette01"><a href="case08-a.shtml">Vignette 1</a></div>
+                     <div class="vignette02"><a href="case08-b.shtml">Vignette 2</a></div>
+                     <div class="vignette03"><a href="case08-c.shtml">Vignette 3</a></div>
+                     <div class="conclusions"><a href="case08-conclusions.shtml">Conclusion</a></div>
+                </div>
+          </div>
+          <div class="AccordionPanel">
+			<div class="AccordionPanelTab">Selecting a Research Project</div>
+                <div class="AccordionPanelContent SelectingResearchProject">
+					 <div class="intro"><a href="case09-intro.shtml">Introduction</a></div>
+                     <div class="vignette01"><a href="case09-a.shtml">Vignette 1</a></div>
+                     <div class="vignette02"><a href="case09-b.shtml">Vignette 2</a></div>
+                     <div class="vignette03"><a href="case09-c.shtml">Vignette 3</a></div>
+                     <div class="conclusions"><a href="case09-conclusions.shtml">Conclusion</a></div>
+                </div>
+          </div>
+          <div class="AccordionPanel">
+			<div class="AccordionPanelTab">Understanding Informed Consent for Research</div>
+                <div class="AccordionPanelContent UnderstandingInformedConsentforResearch">
+					 <div class="intro"><a href="case10-intro.shtml">Introduction</a></div>
+                     <div class="vignette01"><a href="case10-a.shtml">Vignette 1</a></div>
+                     <div class="vignette02"><a href="case10-b.shtml">Vignette 2</a></div>
+                     <div class="vignette03"><a href="case10-c.shtml">Vignette 3</a></div>
+                     <div class="conclusions"><a href="case10-conclusions.shtml">Conclusion</a></div>
+                </div>
+          </div>
+    </div>
+    <div class="menuItem"><a href="Additional-Resources.pdf">Additional Resources (pdf)</a></div>
+    <!--<div class="menuItem">Additional Issues for Discussion (pdf)</div>-->
+    <div class="menuItem acknowledgements"><a href="acknowledgements.shtml">Acknowledgements and Funding</a></div>
+    <div class="menuItem"><a href="contact.php">Contact Us</a></div>

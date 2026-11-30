@@ -1,0 +1,353 @@
+@charset "UTF-8";
+/* CSS Document */
+
+:focus {outline:none;}
+::-moz-focus-inner {border:0;}
+
+li {
+	list-style-type:none; 
+}
+
+ol li {
+	list-style-type:decimal; 
+}
+
+a {
+	text-decoration: none;
+}
+
+#mainTable {
+	margin: 0 auto;
+	border-collapse: collapse;
+}
+
+#gridHeader {
+	background-color:#000000;
+	height: 58px;
+	color: #FFF;
+	font-family: Verdana, Geneva, sans-serif;
+	font-size: 22px;
+	padding-left: 20px;
+}
+	
+#menucol {
+	width: 220px;
+	background-color: #ebeae0;
+	border-right: 1px solid #000;
+	padding: 14px;
+	font-family: Verdana, Geneva, sans-serif;
+	font-size:12px;	
+	}
+	
+#topRightLogo {
+	float:right;
+	}
+	
+#topLeftLogo {
+	float:left;
+	}
+	
+.menuItem {
+	font-weight: 700;
+    margin: 12px 0 0;
+	}
+	
+.menuItem a {
+	color: #000;
+	text-decoration: none;
+	}
+	
+#videoCont {
+	height: 252px;
+	margin-bottom: 20px;
+	background: #bcc3dc;
+	position: relative; 
+}
+
+#videoDescription {
+	padding: 10px;
+	font-weight:700; 
+	text-align: center;
+}
+#videoTranscript {
+    bottom: 10px;
+    font-size: 12px;
+    font-weight: normal;
+    margin-left: 326px;
+    position: absolute;
+    width: 360px;
+}
+
+#video {
+	float:left;
+	padding-right: 20px;
+}
+
+#questionText {
+	border-top: 1px solid black;
+	padding-top: 16px;
+	font-family:Verdana, Geneva, sans-serif;
+	font-size: .8em;
+	padding-bottom: 12px;
+}
+
+#questionText.conclusion,
+#questionText.curriculum {
+	border-top: none;
+}
+
+#content {
+	padding-top: 20px;
+	padding-left: 20px;
+}
+
+h2 {
+	font-size: 14px;
+	font-weight: 700;
+}
+
+.conclusionFeedbackLink {
+    border: 1px solid #9B2014;
+    color: #9B2014;
+    font-size: 15px;
+    padding: 8px;
+    text-align: center;
+	font-weight: 700;
+}
+
+#contentTitle {
+	color: #9b2014;
+	font-family:"Times New Roman", Times, serif;
+	font-size: 1.5em;
+}
+
+.quizQuestion {
+	margin-left: 80px;
+}
+
+.button {
+    color:#FFF !important;
+    display:inline-block;
+    cursor: pointer;
+    -moz-border-radius:7px;
+    -webkit-border-radius:7px;
+    border-radius:7px;
+    border: solid 1px #da7c0c !important;
+    text-shadow: 0 1px 1px rgba(0,0,0,.3);
+    padding-left:10px;
+    padding-right:10px;
+    padding-top:4px;
+    padding-bottom:4px;
+    *padding-top:0px;
+    *padding-bottom:0px;
+    -webkit-box-shadow: 0 1px 2px rgba(0,0,0,.2);
+    -moz-box-shadow: 0 1px 2px rgba(0,0,0,.2);
+    box-shadow: 0 1px 2px rgba(0,0,0,.2);
+    -webkit-transition:all .2s ease-in-out;
+    -moz-transition:all .2s ease-in-out;
+    transition:all .2s ease-in-out;
+    background: #f78d1d;
+    width: auto;
+    background: -webkit-gradient(linear, left top, left bottom, from(#faa51a), to(#f47a20));
+    background: -moz-linear-gradient(top,  #faa51a,  #f47a20);
+    /* For Internet Explorer 7 */
+    filter:  progid:DXImageTransform.Microsoft.gradient(startColorstr='#faa51a', endColorstr='#f47a20');
+    /* For Internet Explorer 8 */
+    -ms-filter: "progid:DXImageTransform.Microsoft.gradient(startColorstr=#faa51a, endColorstr=#f47a20)";
+    font-size:18px;
+    overflow: visible;
+}
+
+
+.button:hover {
+    background: #f47c20;
+    background: -webkit-gradient(linear, left top, left bottom, from(#f88e11), to(#f06015));
+    background: -moz-linear-gradient(top,  #f88e11,  #f06015);
+    filter:  progid:DXImageTransform.Microsoft.gradient(startColorstr='#f88e11', endColorstr='#f06015');
+}
+
+.button:active {
+    position:relative;
+    top:1px;
+    color: #fcd3a5;
+    background: -webkit-gradient(linear, left top, left bottom, from(#f47a20), to(#faa51a));
+    background: -moz-linear-gradient(top,  #f47a20,  #faa51a);
+    filter:  progid:DXImageTransform.Microsoft.gradient(startColorstr='#f47a20', endColorstr='#faa51a');
+}
+
+.button.greyButton {
+    font-weight: normal;
+    font-size:12px;
+    padding:2px 10px !important;
+    border: solid 1px #666 !important;
+    color: #666 !important;
+    background: #f78d1d;
+    background: -webkit-gradient(linear, left top, left bottom, from(#f2f2f2), to(#dbdbdb));
+    background: -moz-linear-gradient(top,  #f2f2f2,  #dbdbdb);
+    filter:  progid:DXImageTransform.Microsoft.gradient(startColorstr='#f2f2f2', endColorstr='#dbdbdb');
+    text-shadow: none;
+}
+.button.greyButton:hover {
+    font-size:12px;
+    padding:2px 10px !important;
+    border: solid 1px #666 !important;
+    color: #666 !important;
+    background: #f47c20;
+    background: -webkit-gradient(linear, left top, left bottom, from(#e3e3e3), to(#cbcbcb));
+    background: -moz-linear-gradient(top,  #e3e3e3,  #cbcbcb);
+    filter:  progid:DXImageTransform.Microsoft.gradient(startColorstr='#e3e3e3', endColorstr='#cbcbcb');
+}
+
+.button.greyButton:active {
+    font-size:12px;
+    padding:2px 10px !important;
+    border: solid 1px #666 !important;
+   ;color: black !important;
+    background: -webkit-gradient(linear, left top, left bottom, from(#dbdbdb), to(#f2f2f2));
+    background: -moz-linear-gradient(top,  #dbdbdb,  #f2f2f2);
+    filter:  progid:DXImageTransform.Microsoft.gradient(startColorstr='#dbdbdb', endColorstr='#f2f2f2');
+}
+
+.button.linkButton {
+    color: black !important;
+    font-size: 14px;
+}
+
+.button.linkButton:hover {
+    font-size:14px;
+    color: black !important;
+}
+
+
+
+.CollapsiblePanelTab .button {
+	float: left;
+}
+
+.CollapsiblePanelContent.correct {
+	color:#060;
+}
+
+.AccordionPanelContent a {
+	color: black;
+	font-weight: normal;
+}
+
+	
+#DevelopingCulturalUnderstandingSection.intro .DevelopingCulturalUnderstanding .intro a,
+#DevelopingCulturalUnderstandingSection.vignette01 .DevelopingCulturalUnderstanding .vignette01 a,
+#DevelopingCulturalUnderstandingSection.vignette02 .DevelopingCulturalUnderstanding .vignette02 a,
+#DevelopingCulturalUnderstandingSection.vignette03 .DevelopingCulturalUnderstanding .vignette03 a,
+#DevelopingCulturalUnderstandingSection.conclusions .DevelopingCulturalUnderstanding .conclusions a,
+#EnsuringPersonalSafety.intro .EnsuringPersonalSafety .intro a,
+#EnsuringPersonalSafety.vignette01 .EnsuringPersonalSafety .vignette01 a,
+#EnsuringPersonalSafety.vignette02 .EnsuringPersonalSafety .vignette02 a,
+#EnsuringPersonalSafety.vignette03 .EnsuringPersonalSafety .vignette03 a,
+#EnsuringPersonalSafety.conclusions .EnsuringPersonalSafety .conclusions a,
+#ExceedingLevelofTraining.intro .ExceedingLevelofTraining .intro a,
+#ExceedingLevelofTraining.vignette01 .ExceedingLevelofTraining .vignette01 a,
+#ExceedingLevelofTraining.vignette02 .ExceedingLevelofTraining .vignette02 a,
+#ExceedingLevelofTraining.vignette03 .ExceedingLevelofTraining .vignette03 a,
+#ExceedingLevelofTraining.conclusions .ExceedingLevelofTraining .conclusions a,
+#EnsuringSustainableandAppropriateBenefits.intro .EnsuringSustainableandAppropriateBenefits .intro a,
+#EnsuringSustainableandAppropriateBenefits.vignette01 .EnsuringSustainableandAppropriateBenefits .vignette01 a,
+#EnsuringSustainableandAppropriateBenefits.vignette02 .EnsuringSustainableandAppropriateBenefits .vignette02 a,
+#EnsuringSustainableandAppropriateBenefits.vignette03 .EnsuringSustainableandAppropriateBenefits .vignette03 a,
+#EnsuringSustainableandAppropriateBenefits.conclusions .EnsuringSustainableandAppropriateBenefits .conclusions a,
+#AddressingAncillaryBenefit.intro .AddressingAncillaryBenefit .intro a,
+#AddressingAncillaryBenefit.vignette01 .AddressingAncillaryBenefit .vignette01 a,
+#AddressingAncillaryBenefit.vignette02 .AddressingAncillaryBenefit .vignette02 a,
+#AddressingAncillaryBenefit.vignette03 .AddressingAncillaryBenefit .vignette03 a,
+#AddressingAncillaryBenefit.conclusions .AddressingAncillaryBenefit .conclusions a,
+#RecognizingBurdens.intro .RecognizingBurdens .intro a,
+#RecognizingBurdens.vignette01 .RecognizingBurdens .vignette01 a,
+#RecognizingBurdens.vignette02 .RecognizingBurdens .vignette02 a,
+#RecognizingBurdens.vignette03 .RecognizingBurdens .vignette03 a,
+#RecognizingBurdens.conclusions .RecognizingBurdens .conclusions a,
+#ShiftingResources.intro .ShiftingResources .intro a,
+#ShiftingResources.vignette01 .ShiftingResources .vignette01 a,
+#ShiftingResources.vignette02 .ShiftingResources .vignette02 a,
+#ShiftingResources.vignette03 .ShiftingResources .vignette03 a,
+#ShiftingResources.conclusions .ShiftingResources .conclusions a,
+#TellingTheTruth.intro .TellingTheTruth .intro a,
+#TellingTheTruth.vignette01 .TellingTheTruth .vignette01 a,
+#TellingTheTruth.vignette02 .TellingTheTruth .vignette02 a,
+#TellingTheTruth.vignette03 .TellingTheTruth .vignette03 a,
+#TellingTheTruth.conclusions .TellingTheTruth .conclusions a,
+#SelectingResearchProject.intro .SelectingResearchProject .intro a,
+#SelectingResearchProject.vignette01 .SelectingResearchProject .vignette01 a,
+#SelectingResearchProject.vignette02 .SelectingResearchProject .vignette02 a,
+#SelectingResearchProject.vignette03 .SelectingResearchProject .vignette03 a,
+#SelectingResearchProject.conclusions .SelectingResearchProject .conclusions a,
+#UnderstandingInformedConsentforResearch.intro .UnderstandingInformedConsentforResearch .intro a,
+#UnderstandingInformedConsentforResearch.vignette01 .UnderstandingInformedConsentforResearch .vignette01 a,
+#UnderstandingInformedConsentforResearch.vignette02 .UnderstandingInformedConsentforResearch .vignette02 a,
+#UnderstandingInformedConsentforResearch.vignette03 .UnderstandingInformedConsentforResearch .vignette03 a,
+#UnderstandingInformedConsentforResearch.conclusions .UnderstandingInformedConsentforResearch .conclusions a,
+#acknowledgementsPage .acknowledgements a,
+#aboutCaseStudiesPage .aboutCaseStudies a,
+#homePage .home a
+
+{
+	color: #9b2014;
+	font-weight:700;
+}
+
+.nextLink {
+	text-decoration: none;
+	font-family: Verdana, Geneva, sans-serif;
+	float:right;
+	font-size:12px;
+	text-transform: uppercase;
+}
+
+.nextLink a {
+	text-decoration: underline;
+}
+
+.viewAll {
+	text-decoration: none;
+	font-family: Verdana, Geneva, sans-serif;
+	float:left;
+	font-size:12px;
+	text-decoration: underline;
+	text-transform: uppercase;
+}
+
+.homepageRedCopy {
+	color: #9B2014;
+    font-family: "Times New Roman",Times,serif;
+    font-size: 1.0em;
+	line-height: 1.3em;
+}
+
+.redCopy {
+	color: #9B2014;
+}
+
+.homepageCopy {
+	font-family: Verdana,Geneva,sans-serif;
+    font-size: 0.8em;
+}
+
+#copyrightTable {
+	margin: 0 auto;
+	border-collapse: collapse;
+	font-family: Verdana,Geneva,sans-serif;
+    font-size: 0.7em;
+	border-top: 1px solid #666;
+	margin-top: 8px;
+	padding-top: 6px;
+}
+
+.introLink {
+	text-align:right;
+	font-size:16px;
+	font-weight:700;
+}
+
+.center{
+	text-align:center;
+}
+
+                     
