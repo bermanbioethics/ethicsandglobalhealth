@@ -42,7 +42,7 @@ function openAllPanels()
 		
 		<p>While sometimes overlooked when compared to the costs incurred by sending institutions (e.g., time, financial support, personnel), short-term global health training experience can create costs or burdens for host institutions. This case will help trainees, sending and host institutions, and sponsors of these training experiences learn to identify some of these potential burdens, and where possible, develop strategies to minimize them.</p>
 <p>Let’s consider the following vignette.</p>
-<p><span class="redCopy">If you have not yet told us about yourself, please consider doing so now. <a href="https://www.surveymonkey.com/s/GNBSW9S" target="_blank">Click here &gt;&gt;</a></span></p>
+<p class="redCopy">If you have not yet <a href="https://www.surveymonkey.com/s/GNBSW9S" target="_blank">told us about yourself</a>, please consider doing so now.</p>
 <p>This case adapted from Provenzano AM, Graber LK, Elansary M, Khoshnood K, Rastegar A, Barry M. Short-term global health research projects by US medical students: ethical challenges for partnerships. Am J Trop Med Hyg. 2010 Aug;83(2):211-4.</p>
 <p><a class="button greyButton linkButton center" href="case06-a.shtml">Click to proceed </a> 
 	<br />

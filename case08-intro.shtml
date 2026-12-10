@@ -44,7 +44,7 @@ function openAllPanels()
 <p>This case will help trainees, sending and host institutions recognize the complexity of &quot;truth telling&quot; in different cultural contexts. Understanding these differences can help make short-term training experiences and longer-term collaborations more successful. </p>
 <p>In some locales, &quot;truth telling&quot; is closely tied to legal doctrines of informed consent and autonomy; this case does not address these legal issues but instead focuses on how this ethical norm can differ. </p>
 <p>Let’s consider the following vignette.</p>
-<p><span class="redCopy">If you have not yet told us about yourself, please consider doing so now. <a href="https://www.surveymonkey.com/s/GNBSW9S" target="_blank">Click here &gt;&gt;</a></span></p>
+<p class="redCopy">If you have not yet <a href="https://www.surveymonkey.com/s/GNBSW9S" target="_blank">told us about yourself</a>, please consider doing so now.</p>
 <p><a class="button greyButton linkButton center" href="case08-a.shtml">Click to proceed </a> 
 	<br />
 </p>

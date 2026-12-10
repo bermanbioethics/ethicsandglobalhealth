@@ -44,7 +44,7 @@ function openAllPanels()
 <p>One of the most important issues a trainee might face arises during the process of informed consent for research. Although widely accepted as a requirement of ethical research, communities around the world have a diverse range of perspectives on informed consent and its ethical justification that rests in respecting individual autonomy. </p>
 <p>In this case, we will consider some, though not all, of the challenges trainees, their sending institutions, and host sites, might face during the informed consent process for research.</p>
 <p>Let’s consider the following vignette.</p>
-<p><span class="redCopy"><a href="https://jh.qualtrics.com/jfe/form/SV_d6ed75v46ExpUVM" target="_blank">If you have not yet told us about yourself, please consider doing so now.</a></span></p>
+<p class="redCopy">If you have not yet <a href="https://www.surveymonkey.com/s/GNBSW9S" target="_blank">told us about yourself</a>, please consider doing so now.</p>
 <p><a class="button greyButton linkButton center" href="case10-a.shtml">Click to proceed </a> 
 	<br />
 </p>

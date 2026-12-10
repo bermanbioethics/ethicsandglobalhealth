@@ -43,8 +43,7 @@ function openAllPanels()
       <div id="questionText"> 
         <p><span id="contentTitle">CASE 9: Selecting a Research Project</span><br />
         </p>
-        <p><span class="redCopy">If you have not yet told us about yourself, please consider doing so now. <a href="https://www.surveymonkey.com/s/GNBSW9S" target="_blank">Click here &gt;&gt;</a><a href="#"></a></span><br />
-        </p>
+        <p class="redCopy">If you have not yet <a href="https://www.surveymonkey.com/s/GNBSW9S" target="_blank">told us about yourself</a>, please consider doing so now.</p>
 <p><strong>Vignette 1:</strong> Bryce is a public health student interested in surveillance for emerging diseases. As part of his thesis, he has proposed a research project evaluating disease surveillance strategies in an Asian country. His research advisor has a long standing collaboration there focused on the environmental impact of local farming practices. Bryce is aware that there is some suspicion that a novel influenza virus could be arising in certain “hot spots” near these local farms and he is excited about evaluating this possibility. His home advisor thinks the local community would be supportive of such a project and he helps Bryce organize a short-term training program to do so. </p>
         <p>However, shortly after Bryce arrives, his local supervisor is no longer interested in the disease surveillance project. A group of local farmers, too, has heard about the project and opposes it. Bryce’s local supervisor asks him to change his research proposal, but Bryce is concerned that this might be against the terms of his funding sponsor.</p>
         <p><strong><a name="questions" id="questions"></a></strong><strong>What should Bryce do?</strong></p>

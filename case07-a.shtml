@@ -43,7 +43,7 @@ function openAllPanels()
       <div id="questionText"> 
         <p><span id="contentTitle">CASE 7: Shifting Resources </span><br />
         </p>
-        <p class="redCopy">If you have not yet told us about yourself, please consider doing so now. <a href="https://www.surveymonkey.com/s/GNBSW9S" target="_blank">Click here &gt;&gt;</a><a href="#"></a></p>
+        <p class="redCopy">If you have not yet <a href="https://www.surveymonkey.com/s/GNBSW9S" target="_blank">told us about yourself</a>, please consider doing so now.</p>
         <p><strong>Vignette 1: </strong>Cheyenne is a medical student who just arrived in Oceania to begin a six-week research and service project studying tobacco use interventions and working in a public health clinic. She, her home advisor, and her local advisor, Dr. Siti, developed an exciting collaborative project regarding a tobacco use intervention for her six-week experience. Dr. Siti knows the community well; having spent her life in the region, she is a beloved local health care worker. Dr. Siti’s research, however, relates more to water sanitation and parasitic diseases. </p>
         <p><a name="questions" id="questions"></a><strong>In this vignette, Cheyenne presents Dr. Siti with funds for research support staff. In response, Dr. Siti is considering taking a more active role in her project. Which of the following best represents an ethical concern with this situation?</strong></p>
         <div id="CollapsiblePanelGroup2" class="CollapsiblePanelGroup">
