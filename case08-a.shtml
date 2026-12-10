@@ -83,7 +83,7 @@ function openAllPanels()
       </div>
       </div>
       <div class="viewAll"><a href="#questions" onclick="openAllPanels()" value="View All">View all responses</a></div>
-      <div class="nextLink">Click <a href="case08-b.shtml">Next</a> to proceed…</div></td>
+      <div class="nextLink"><a href="case08-b.shtml">NEXT</a></div></td>
   </tr>
   </tr>
   
