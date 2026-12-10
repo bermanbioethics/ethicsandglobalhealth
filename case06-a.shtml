@@ -44,7 +44,7 @@ function openAllPanels()
       <div id="questionText">
         <p><span id="contentTitle">CASE 6: Recognizing Burdens</span><br />
         </p>
-        <p class="redCopy">If you have not yet told us about yourself, please consider doing so now. <a href="http://www.surveymonkey.com/s/GNBSW9S" target="_blank">Click here &gt;&gt;</a><a href="#"></a></p>
+        <p class="redCopy">If you have not yet told us about yourself, please consider doing so now. <a href="https://www.surveymonkey.com/s/GNBSW9S" target="_blank">Click here &gt;&gt;</a><a href="#"></a></p>
         <p><strong>Vignette 1:</strong> Qing is a PhD student in medical sociology who has received a research fellowship to spend 8 weeks in South America. She will be doing a needs assessment for a new clinic. Qing has been in contact with the medical director, Dr. Gonzalez, who has been helping her with the logistical planning surrounding her trip. In addition to obtaining the necessary documentation for her visa application, Dr. Gonzalez has been busy getting the new volunteer residence ready.  Qing’s funding only covers her travel to the site, but she has made an agreement with the clinic that they will provide housing in exchange for her research assistance. </p>
 <p><strong><a name="questions" id="questions"></a></strong><strong>The clinic hired a car to drive Qing six hours from the airport to the site where she will be working. She is the first foreign volunteer to visit the clinic, and the staff has prepared lovely dinners for her. Qing feels guilty about the resources being used on her behalf. How should she deal with these emotions?</strong></p>
 <div id="CollapsiblePanelGroup2" class="CollapsiblePanelGroup">

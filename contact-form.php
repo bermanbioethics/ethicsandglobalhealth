@@ -4,7 +4,7 @@ if (session_id() == '') session_start();
 *  Title: Easy PHP Contact Form (Non Captcha Version)
 *  Version: 2.0 @ September 14, 2010
 *  Author: Vishal P. Rao
-*  Website: http://www.easyphpcontactform.com
+*  Website: https://www.easyphpcontactform.com
 ********************************************************************************
 *  COPYRIGHT NOTICE
 *  Copyright 2010 Vishal P. Rao. All Rights Reserved.
@@ -239,9 +239,9 @@ echo <<<EOD
 <input type="hidden" name="check" value="">
 </form>
 <!-- Removing the attribution link without obtaining a licence is illegal and prohibited -->
-<!-- Check out Branding Removal option at http://www.easyphpcontactform.com/ 
+<!-- Check out Branding Removal option at https://www.easyphpcontactform.com/ 
 <div style="width:100%;text-align:right;font-size:80%;margin-top: 0;">
-<a href="http://www.easyphpcontactform.com/" title="PHP Contact Form" target="_blank">PHP Contact Form</a>
+<a href="https://www.easyphpcontactform.com/" title="PHP Contact Form" target="_blank">PHP Contact Form</a>
 </div>-->
 </div>
 EOD;
@@ -255,7 +255,7 @@ function clean_var($variable) {
 }
 
 /**
-Email validation function. Thanks to http://www.linuxjournal.com/article/9585
+Email validation function. Thanks to https://www.linuxjournal.com/article/9585
 */
 function validEmail($email)
 {

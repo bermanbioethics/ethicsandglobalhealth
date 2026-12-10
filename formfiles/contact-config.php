@@ -3,7 +3,7 @@
 *  Title: Easy PHP Contact Form (Non Captcha Version)
 *  Version: 2.0 @ September 14, 2010
 *  Author: Vishal P. Rao
-*  Website: http://www.easyphpcontactform.com
+*  Website: https://www.easyphpcontactform.com
 ********************************************************************************
 *  COPYRIGHT NOTICE
 *  Copyright 2010 Vishal P. Rao. All Rights Reserved.

@@ -43,7 +43,7 @@ function openAllPanels()
       <div id="questionText">
         <p><span id="contentTitle">CASE 2: Ensuring Personal Safety</span><br />
         </p>
-        <p class="redCopy">If you have not yet told us about yourself, please consider doing so now. <a href="http://www.surveymonkey.com/s/GNBSW9S" target="_blank">Click here &gt;&gt;</a><a href="#"></a> </p>
+        <p class="redCopy">If you have not yet told us about yourself, please consider doing so now. <a href="https://www.surveymonkey.com/s/GNBSW9S" target="_blank">Click here &gt;&gt;</a><a href="#"></a> </p>
         <div id="questionText2">
           <p><strong>Vignette 1: </strong>Ben is a graduate student working in Eastern Europe on an epidemiology project on tuberculosis in prisons. He comes equipped with N95 face masks to help protect him from multi-drug resistant tuberculosis, as he knows it is prevalent in the prison he will be working at. When he arrives at the prison, he notices that none of his colleagues are wearing a mask.</p>
           <p>Ben’s advisors at his sending institution specifically instructed him to wear an N95 mask at all times when visiting the prisons. He is conflicted, however. On one hand, if he wears his mask, he feels he would not be in solidarity with his colleagues. On the other hand, if he does not wear his mask, he would be placing himself at risk – even if ventilation helps prevent the spread of TB,  it is not nearly as effective as an N95 mask. </p>
