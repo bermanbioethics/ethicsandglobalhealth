@@ -1,3 +1,5 @@
+---
+---
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml">
 <head>
@@ -25,7 +27,7 @@
     <td colspan="2" id="gridHeader">Ethical Challenges in Short-Term Global Health Training</td>
   </tr>
   <tr>
-    <td valign="top" id="menucol"><!--#include virtual="sidebarMenu.shtml" --></td>
+    <td valign="top" id="menucol">{% include sidebarMenu.html %}</td>
     <td valign="top" id="content"><div id="questionText" class="curriculum">
       <strong>Course Introduction</strong>
       <p>This series of cases introduces trainees and others involved in global health research and service to ethical issues that may arise during short-term training experiences abroad. Being able to recognize and navigate these issues is critical for avoiding harm to communities as well as facilitating a long-term, productive collaboration for the betterment of global health (1). The Working Group on Ethics Guidelines for Global Health Training (<a style="text-decoration: underline;" href="https://www.ncbi.nlm.nih.gov/pubmed/21118918" target="_blank">WEIGHT</a>) has recently published best practice guidelines for this setting (2). </p>

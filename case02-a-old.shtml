@@ -1,3 +1,5 @@
+---
+---
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml">
 <head>
@@ -33,7 +35,7 @@ function openAllPanels()
     <td colspan="2" id="gridHeader">Ethical Challenges in Short-Term Global Health Training</td>
   </tr>
   <tr>
-    <td valign="top" id="menucol"><!--#include virtual="sidebarMenu.shtml" --></td>
+    <td valign="top" id="menucol">{% include sidebarMenu.html %}</td>
     <td valign="top" id="content"><div id="videoCont">
         <div id="video"><a href="movies/Case_4-Question_1.m4v" rel="shadowbox;height=480;width=640"><img src="images/Case-4-Vignette-1.jpg" width="336" height="252" /></a></div>
         <div id="videoDescription">
