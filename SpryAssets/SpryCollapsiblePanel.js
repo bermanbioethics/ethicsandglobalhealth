@@ -529,7 +529,7 @@ Spry.Widget.CollapsiblePanelGroup.prototype.openAllPanels = function(correctAnsw
 		var w = this.getElementWidget(cpanels[i]);
 
 		// MAC HACK 6.29.2011; exclude the correctAnswer (i) element from open(). It's already open.
-		// correctAnswer is passed via .shtml file like onclick="cpg2.openAllPanels(3);"
+		// correctAnswer is passed via .html file like onclick="cpg2.openAllPanels(3);"
 		if (w && !w.isOpen() && i != correctAnswer) //if (w && !w.isOpen())
 			w.open();
 	}
